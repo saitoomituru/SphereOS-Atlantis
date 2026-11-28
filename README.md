@@ -4,6 +4,8 @@
 
 SphereOS Atlantisは、ZeroRoomLabのPortable Civilization Programにおける**World / Meaning側のOS architecture**として接続する。Worldを特定game engine、XR device、LLM provider、network、あるいは一つの宗教・科学・物語へ所有させず、replaceableなVessel / Bridgeへ投影できることを狙う。
 
+次元主権の研究において、SphereOS Atlantisは、当事者が自分たちのWorldをつくり、境界を保ちながら他のWorldとの接続を選べるための公開アーキテクチャです。[ZeroRoomLabの研究と支援](https://github.com/saitoomituru/ZeroRoomLab-manifest/blob/main/FUNDING.md#次元主権の研究を支える)
+
 Game / Real / Villageは直列stageではなく並行workstreamである。この接続はAtlantisの既存statusを上書きせず、standalone runtimeや未実装surfaceを完成済みとは扱わない。上位Program: [Fork the Lab. Deploy a World. #47](https://github.com/saitoomituru/ZeroRoomLab-manifest/issues/47)
 
 
