@@ -1,0 +1,13 @@
+{
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "bpm": 103,
+  "start": 0,
+  "duration": 60,
+  "srt": "local-assets/lyrics.srt",
+  "font": "local-assets/licensed-font.otf",
+  "background": "local-assets/background.mp4",
+  "audio": "local-assets/master.m4a",
+  "output": "output.mp4"
+}
