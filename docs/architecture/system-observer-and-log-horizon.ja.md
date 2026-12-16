@@ -78,3 +78,16 @@ SphereOSは両方を第一級に保持し、Astralを主観だから削除せず
 - IBD: FAM JSONP、projection、hash、freshness、OAE ref、Last Orderの保存・検索
 - Q Atlantis: 公開研究説明と物理／情報子の棚分離
 - AAE／adapter: 実際のmodel、network、sensor観測とreceipt生成
+
+
+## 時事同期事故からの追加設計課題（2026-12-16、非規範・review候補）
+
+`[HYPOTHESIS]` `[NOT TESTED]`。既存契約の変更、stable schema、runtime実装完了を意味しない。
+
+AGI生モデルを第三者harness経由で収容できても、観測・意味・権限・訂正のOS責務は残る。 推論能力は外部Worldの最新性の証拠ではない。未知語の独自語扱い、発言イベントと命題の真偽の混同、根拠のない隠蔽因果の生成を同型のhazard候補として扱う。
+
+### Atlantis側の提案
+PLI/LLMI/Execution Envelopeで未知語・現在性要求・出典要求・訂正を観測トリガーにする。FAM/OAE候補でsource event、observation、interpretation、causation、authority、claim scope、World、as-of時刻、unresolved、依存artifactを区別。Fold NICのsync signalは再観測要求にroutingし、取得receiptのfreshness/coverageを吟味。IBD等の永続保存を別component責務として保つ。model context/cache/KVの再注入・無効化はprovider capabilityに応じて行い、不可能なら新session等の回復branchを提示。訂正で過去OAEを捏造せず新revisionを追記。検索失敗は全面停止でなく局所UNKNOWN、仮説branch、明示的なas-of応答を許す。T01/02/06/07/08/10を主担当、T03/04/05/09は結合試験。
+
+
+具体的なChatGPT事故ログ5段階と抽象回帰テストT01–T10は[研究note](../../note/20261216-1854__時事同期事故とAGI時代の意味OS.ja.md)および[Issue #39](https://github.com/saitoomituru/SphereOS-Atlantis/issues/39)、[相互Issue](https://github.com/saitoomituru/fold-nic/issues/8)を参照。正式MAGI resolver未実行につき正本への規範昇格は保留する。
