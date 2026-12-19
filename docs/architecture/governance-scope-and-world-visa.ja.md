@@ -126,3 +126,36 @@ downstream_propagation: AAE／ASTRO／IBDは採用時に各repositoryで適合�
 - [意味と器の二重記述憲章](../charter/meaning-and-vessel-dual-register.ja.md)
 - [1.x実行系・SDKエンジニア参入ガイド](1x-sdk-engineering-entrypoint.ja.md)
 - [贈与コモンズlineageと局所World拡張](gift-commons-lineage-and-local-extension.ja.md)
+
+---
+
+## 2026-12-20 追補：普遍GCと最小帰責界面（設計候補）
+
+Manifestの最小拘束Harness原則を意味OSの境界契約へ接続する。人間、Model、Agent、研究組織の種別で一律に帰責を決めない。厳格な履行が必要なoperationだけを局所化し、必要なら明示的決定木・状態機械・validatorへDispatchする。探索面の確率性と執行面の保証を分離する。決定論でも仕様・入力・実装の誤りは残る。
+
+開発者が指示した既存「カミュ」Firewall ABIを接続候補とし、Kamii Gateway（#35）および既存World Visa、Execution Envelope、OAE/Last Orderとの接続を照合する。正式ABIの名前・版・schemaは本追補で新設・変更しない。
+
+候補フロー（非規範、既存ABI変更なし）:
+```text
+FAM/FQuery exploration (human/model/agent)
+ -> candidate + scoped evidence
+ -> declared authority / capability / World boundary
+ -> minimal deterministic enforcement where required
+ -> effect / receipt / scoped_avoid / unknown / Last Order
+ -> universal GC: detach failed relation, preserve permitted state,
+    recovery / dormancy / reclassification / optional redispatch
+```
+
+普遍GCは主体の廃棄ではなく意味接続の解除と再投入可能性の管理。停止は対象operationに局所化し、他World・主体・資産へ価値裁定を伝播させない。OAEは因果・観測・revision・欠損を維持し、経済損失の分散は外部Supply（保険、準備金、法務、社会保障）の契約に委ねる。法的責任の消滅や無条件の実行権限を生成しない。人間の同意・退出・生存は再投入の条件にしない。
+
+評価は観測品質、仕様適合、推論精度、要求適合、UX、生産性、安全性、回復性を分離する。最小帰責界面の指標候補は強制gate数、拘束されるoperation範囲、誤停止率、被害到達域、復旧時間、探索機会損失。単純なgate数最小化で安全や救済を犠牲にしない。
+
+受入fixture候補（NOT TESTED）:
+- [ ] 同一候補をhuman/ML/deterministic機械由来で比較し、authorityとeffectで判定する。
+- [ ] 必須不変条件違反、権限不明、外部不可逆操作を局所停止しreceiptを保存する。
+- [ ] 通常の探索失敗を他Worldの禁止や主体全体の排除に変換しない。
+- [ ] 再投入は明示authority、同意、保存・消去・秘密境界に従う。
+- [ ] プール不足・相関障害時は新規リスクを制限し救済経路を保持する。
+- [ ] 旧SphereOS 3.x SDKのサンセットと現行実装を混同しない。
+
+状態: 設計追補のみ。普遍GC runtime、Firewall ABI適合、リスクプール実装・実験は未確認。Registry、stable ID、schema、release coordinateの変更なし。
